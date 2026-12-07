@@ -15,15 +15,15 @@ URI
 
 GET /v3/{project_id}/node-type
 
-.. table:: **Table 1** Path parameters
+.. table:: **Table 1** URI parameters
 
-   +-----------------+-----------------+-----------------+----------------------------------------------------------------+
-   | Parameter       | Mandatory       | Type            | Description                                                    |
-   +=================+=================+=================+================================================================+
-   | project_id      | Yes             | String          | Project ID of a tenant in a region.                            |
-   |                 |                 |                 |                                                                |
-   |                 |                 |                 | For details, see :ref:`Obtaining a Project ID <drs_api_0106>`. |
-   +-----------------+-----------------+-----------------+----------------------------------------------------------------+
+   +-----------------+-----------------+-----------------+-------------------------------------------------------------------------+
+   | Parameter       | Mandatory       | Type            | Description                                                             |
+   +=================+=================+=================+=========================================================================+
+   | project_id      | Yes             | String          | Project ID of a tenant in a region.                                     |
+   |                 |                 |                 |                                                                         |
+   |                 |                 |                 | To obtain this value, see :ref:`Obtaining a Project ID <drs_api_0106>`. |
+   +-----------------+-----------------+-----------------+-------------------------------------------------------------------------+
 
 .. table:: **Table 2** Query parameters
 
@@ -161,6 +161,8 @@ Status Code Description
 200         OK
 400         Bad Request
 =========== ===========
+
+For other statuses, see \ :ref:`Status Code <drs_api_0108>`.
 
 Error Code
 ----------
