@@ -28,6 +28,8 @@ Public API Management
 -  :ref:`Querying Tasks of a Tenant <drs_03_0138>`
 -  :ref:`Querying Task Statuses in Batches <drs_api_0150>`
 -  :ref:`Querying Available Node Specifications <drs_03_0239>`
+-  :ref:`Querying the LTS Configuration <en-us_topic_0000002688046970>`
+-  :ref:`Updating the LTS Configuration <en-us_topic_0000002687887112>`
 
 .. toctree::
    :maxdepth: 1
@@ -56,3 +58,5 @@ Public API Management
    querying_tasks_of_a_tenant
    querying_task_statuses_in_batches
    querying_available_node_specifications
+   querying_the_lts_configuration
+   updating_the_lts_configuration
